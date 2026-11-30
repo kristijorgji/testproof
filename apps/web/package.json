@@ -42,7 +42,7 @@
     "zod": "^4.6.6"
   },
   "devDependencies": {
-    "@storybook/addon-a11y": "^10.6.8",
+    "@storybook/addon-a11y": "^10.6.9",
     "@storybook/react-vite": "^10.6.9",
     "@tailwindcss/postcss": "^4.3.5",
     "@testproof/eslint-config": "workspace:*",
