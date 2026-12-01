@@ -9,7 +9,7 @@
   },
   "dependencies": {
     "@kristijorgji/eslint-config-react-typescript": "^3.0.0",
-    "@kristijorgji/eslint-config-typescript": "^1.2.3",
+    "@kristijorgji/eslint-config-typescript": "^2.0.0",
     "@next/eslint-plugin-next": "^16",
     "eslint-plugin-i18next": "^6.1.5",
     "eslint-plugin-jsx-a11y": "^6",
