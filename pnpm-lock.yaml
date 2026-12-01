@@ -75,8 +75,8 @@ importers:
         specifier: ^4.13.21
         version: 4.13.21
       i18next:
-        specifier: ^27.2.6
-        version: 27.2.6(typescript@7.0.2)
+        specifier: ^27.2.10
+        version: 27.2.10(typescript@7.0.2)
       lucide-react:
         specifier: ^1.83.0
         version: 1.83.0(@types/react@19.2.18)(react@19.2.8)
@@ -94,7 +94,7 @@ importers:
         version: 19.2.8(react@19.2.8)
       react-i18next:
         specifier: ^18.0.3
-        version: 18.0.3(@types/react@19.2.18)(i18next@27.2.6(typescript@7.0.2))(react@19.2.8)(typescript@7.0.2)
+        version: 18.0.3(@types/react@19.2.18)(i18next@27.2.10(typescript@7.0.2))(react@19.2.8)(typescript@7.0.2)
       server-only:
         specifier: ^0.0.1
         version: 0.0.1
@@ -3876,8 +3876,8 @@ packages:
     engines: {node: '>=18'}
     hasBin: true
 
-  i18next@27.2.6:
-    resolution: {integrity: sha512-ScRHHL/oAHaEgi78K770XIDQmOiq3BLjD4zxEoDeva4NLXXLPb83mzeSjFw7SefkwCEpLNC+560Pg0Q3BnCLsA==}
+  i18next@27.2.10:
+    resolution: {integrity: sha512-v2hQPOZ4yvfhK5CNyXevVjneTX85rDxgTKSV96tftmp89yrF1MEFIDV0i6jYKEnzR3lnWDe62HktDFy6624/UQ==}
     engines: {node: '>=22'}
     peerDependencies:
       typescript: ^5 || ^6 || ^7
@@ -8359,7 +8359,7 @@ snapshots:
 
   husky@9.1.7: {}
 
-  i18next@27.2.6(typescript@7.0.2):
+  i18next@27.2.10(typescript@7.0.2):
     optionalDependencies:
       typescript: 7.0.2
 
@@ -9070,10 +9070,10 @@ snapshots:
       react: 19.2.8
       scheduler: 0.27.0
 
-  react-i18next@18.0.3(@types/react@19.2.18)(i18next@27.2.6(typescript@7.0.2))(react@19.2.8)(typescript@7.0.2):
+  react-i18next@18.0.3(@types/react@19.2.18)(i18next@27.2.10(typescript@7.0.2))(react@19.2.8)(typescript@7.0.2):
     dependencies:
       html-parse-stringify: 4.0.1
-      i18next: 27.2.6(typescript@7.0.2)
+      i18next: 27.2.10(typescript@7.0.2)
       react: 19.2.8
     optionalDependencies:
       '@types/react': 19.2.18
