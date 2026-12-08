@@ -16,7 +16,7 @@
     "eslint-plugin-react": "^7",
     "eslint-plugin-react-dom": "^5",
     "eslint-plugin-react-x": "^5",
-    "eslint-plugin-storybook": "^10"
+    "eslint-plugin-storybook": "^11"
   },
   "peerDependencies": {
     "eslint": "^9",
