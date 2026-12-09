@@ -30,7 +30,7 @@
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.23",
     "i18next": "^27.2.11",
-    "lucide-react": "^1.85.0",
+    "lucide-react": "^1.88.0",
     "next": "16.5.0",
     "octokit": "^5.0.7",
     "react": "19.2.8",
