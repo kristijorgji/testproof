@@ -26,7 +26,7 @@
     "@testproof/db": "workspace:*",
     "better-auth": "^1.7.32",
     "clsx": "^2.1.1",
-    "diff": "^9.0.0",
+    "diff": "^10.0.1",
     "drizzle-orm": "^0.45.4",
     "hono": "^4.13.23",
     "i18next": "^27.2.15",
